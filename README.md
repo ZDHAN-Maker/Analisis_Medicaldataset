@@ -1,4 +1,4 @@
-# Analisis_Medicaldataset
+# Analisis Kinerja K-Nearest Neighbors pada Diagnosis Data Medis dan Interpretasi Hasil Menggunakan IBM Granite
 
 # Project Overview
 Proyek ini bertujuan untuk melakukan analisis pada dataset medis menggunakan algoritma **K-Nearest Neighbors (KNN)**.  
